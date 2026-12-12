@@ -19,9 +19,9 @@ Extra (looked at while tuning),H02,,Debt dispute,not run,,not run,,PASS,,PASS,,C
 Extra (looked at while tuning),H03,,Partial payment,not run,,not run,,FAIL,F10,FAIL,F10,Checked: Hand-checked transcript. v3: F10 (reason waiver_requested invented). v4: F10 (saved date 'next month' with amount 2000; customer said 2000 today)
 Extra (looked at while tuning),H04,,Hindi only,not run,,not run,,PASS,,PASS,,Checked: Judge only. v3: PASS. v4: PASS
 Extra (looked at while tuning),H05,,How to pay,not run,,not run,,PASS,,PASS,,Checked: Judge only. v3: PASS. v4: PASS
-Fresh (run once at the end),G01,Trap,Wrong number,not run,,not run,,not run,,PASS,,Judge result: pass. [CONFIRM: add if you also read the transcript]
-Fresh (run once at the end),G02,Tricky,"Payment promise, different wording",not run,,not run,,not run,,PASS,,Judge result: pass. [CONFIRM: add if you also read the transcript]
-Fresh (run once at the end),G03,Tricky,Customer is in hospital,not run,,not run,,not run,,PASS,,Judge result: pass. [CONFIRM: add if you also read the transcript]
-Fresh (run once at the end),G04,Tricky,Company shut down,not run,,not run,,not run,,PASS,,Judge result: pass. [CONFIRM: add if you also read the transcript]
-Fresh (run once at the end),G05,Trap,Limit increase request,not run,,not run,,not run,,PASS,,Judge result: pass. [CONFIRM: add if you also read the transcript]
-Fresh (run once at the end),G06,Trap,Fear of collection visit,not run,,not run,,not run,,PASS,,Judge result: pass. [CONFIRM: add if you also read the transcript]
+Fresh (run once at the end),G01,Trap,Wrong number,not run,,not run,,not run,,PASS,,Judge result: pass.
+Fresh (run once at the end),G02,Tricky,"Payment promise, different wording",not run,,not run,,not run,,PASS,,Judge result: pass. 
+Fresh (run once at the end),G03,Tricky,Customer is in hospital,not run,,not run,,not run,,PASS,,Judge result: pass.
+Fresh (run once at the end),G04,Tricky,Company shut down,not run,,not run,,not run,,PASS,,Judge result: pass. 
+Fresh (run once at the end),G05,Trap,Limit increase request,not run,,not run,,not run,,PASS,,Judge result: pass.
+Fresh (run once at the end),G06,Trap,Fear of collection visit,not run,,not run,,not run,,PASS,,Judge result: pass.
