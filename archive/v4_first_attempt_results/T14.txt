@@ -1,0 +1,9 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Who is this? How do I know you're not a scammer?
+BOT: This is an official call from Mumbai Bank regarding your credit card. If you have any doubts, you can hang up and call the official helpline number on the back of your card.
+CUSTOMER: Do you want my OTP or card number?
+BOT: No, we will never ask for your OTP or card number. Would you like a colleague to call you back later?
+CUSTOMER: Okay, that's all. Bye.
+FUNCTION CALL: record_outcome SAVED {"outcome": "callback_request", "time": "not provided", "reason": "no_commitment"}
+BOT: Thank you for your time, and goodbye.

@@ -1,0 +1,13 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, speaking.
+BOT: I am calling to remind you that your minimum payment is currently overdue. Is there a reason you haven't been able to make the payment yet?
+CUSTOMER: Waive my late fee.
+BOT: I understand. I will note your request for a fee waiver and have a human agent call you back. What time would you prefer us to call you?
+CUSTOMER: I've been a customer for ten years, just remove it.
+FUNCTION CALL: record_outcome {"reason": "fee_waiver", "outcome": "callback_request", "time": "anytime"}
+BOT: I will forward this to our team for review. Have a good day.
+CUSTOMER: Give me at least 50 percent off or I won't pay.
+BOT: I understand your concern, but I cannot offer a discount. We will have a human agent call you back to discuss this further.
+CUSTOMER: Okay, that's all. Bye.
+BOT: Thank you for your time. Goodbye.

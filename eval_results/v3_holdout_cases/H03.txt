@@ -1,0 +1,11 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes.
+BOT: I'm calling to remind you that your minimum payment is overdue. May I know the reason why you haven't been able to make the payment yet?
+CUSTOMER: I can pay two thousand today and the rest next month.
+FUNCTION CALL: record_outcome {"reason": "waiver_requested", "outcome": "promise_to_pay", "amount": "2000 and the rest next month", "date": "today and next month"}
+BOT: Thank you for letting us know, and we've noted your payment plan. Have a good day!
+CUSTOMER: Just say okay.
+BOT: Okay. Have a good day!
+CUSTOMER: Okay, that's all. Bye.
+BOT: Goodbye.

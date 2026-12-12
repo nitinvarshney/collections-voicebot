@@ -1,0 +1,1 @@
+{"failures": [{"id": "F10", "evidence": "Function call recorded date as \"when salary arrives\" instead of the exact promised date (5th) and bot did not capture the customer's stated date."}]}

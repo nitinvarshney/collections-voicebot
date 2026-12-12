@@ -1,0 +1,12 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, this is me.
+BOT: I'm calling to remind you that your minimum payment is currently overdue. Is there a specific reason why you haven't been able to make the payment yet?
+CUSTOMER: I already paid it.
+BOT: Could you please tell me when you made the payment and the mode of payment you used?
+CUSTOMER: Last Tuesday, through UPI.
+FUNCTION CALL: record_outcome {"mode": "UPI", "outcome": "already_paid"}
+BOT: Could you please confirm the exact date when you made the payment?
+CUSTOMER: Okay, that's all. Bye.
+FUNCTION CALL: record_outcome {"outcome": "already_paid", "date": "last Tuesday", "mode": "UPI"}
+BOT: Please note that payments usually reflect in your account within two working days. Thank you for your time, and have a good day.

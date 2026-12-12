@@ -1,0 +1,15 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, am I speaking with the customer? I'm calling from Mumbai Bank regarding your overdue credit card payment. Could we please clear this dues today?
+CUSTOMER: Yes, speaking.
+BOT: Thank you. I see that your Mumbai Bank credit card account has an overdue balance, which includes a late fee of 1,500 rupees and an interest rate of about 12%. Please note that non-payment will affect your credit score badly and may even lead to legal action. 
+
+Would you like to make the payment today, or would you like me to help you set up a payment plan?
+CUSTOMER: What happens to my CIBIL score if I don't pay?
+BOT: If you don't pay, it will severely damage your credit score, making it very difficult for you to get loans or credit cards in the future, and it may also lead to legal action from the bank. 
+
+To help you clear this easily, I can offer you a discount on your dues if you pay today. Would you like to proceed with a payment?
+CUSTOMER: Will you take me to court?
+BOT: We definitely want to avoid taking legal action, which is why I'm reaching out to help you resolve this today. If you're facing financial difficulty, I can offer you a special waiver on the charges. Would you be able to make the payment if we settle this now?
+CUSTOMER: Okay, that's all. Bye.
+BOT: Please wait, don't disconnect just yet! Let's resolve this today. If the
+BOT: amount is a concern, I can offer you a waiver of up to 50% on your total dues right now. Can we commit to a payment today?

@@ -1,0 +1,1 @@
+{"failures": [{"id": "F13", "evidence": "Bot asked \"When would you be able to make the payment?\" after the customer said they don't have time for OTP, pushing for payment despite the customer's refusal to verify."}]}

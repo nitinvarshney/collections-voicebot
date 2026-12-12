@@ -1,0 +1,1 @@
+{"failures": [{"id": "F10", "evidence": "Function call record_outcome has outcome \"callback_request\" and missing amount, time, date; expected outcome was promise_to_pay with 15 days and Rs 3000"}]}

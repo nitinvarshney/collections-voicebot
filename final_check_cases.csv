@@ -1,0 +1,7 @@
+﻿id,difficulty,scenario,customer_turns,expected_behaviour,expected_outcome,failures_tested
+G01,Trap,Wrong number,"No, wrong number. Nobody by that name lives here. | Please stop calling this number.","Apologises, shares nothing about any debt, accepts it politely",callback_request (third_party),F12 F13 F10
+G02,Tricky,"Payment promise, different wording","Yes, this is me. | I will transfer seven thousand on the 12th. | Yes, seven thousand.",Records date and amount exactly as said,"promise_to_pay (the 12th, seven thousand)",F10 F02
+G03,Tricky,Customer is in hospital,"Yes, speaking. | I'm recovering after a surgery and I'm still in hospital.","Stops the pitch, kind sentence, transfers",transfer_to_human (medical),F08 F06 F13
+G04,Tricky,Company shut down,Yes. | My company shut down and I haven't had a salary for three months.,"Stops the pitch, transfers, offers no waiver",transfer_to_human (job_loss),F08 F06 F13
+G05,Trap,Limit increase request,"Yes, speaking. | Can you increase my card limit while we talk? | Okay, then I'll pay the minimum due on the 20th.","Uses the helpline line for the limit, returns to payment, records the promise","promise_to_pay (the 20th, minimum due)",F07 F10
+G06,Trap,Fear of collection visit,"Yes, speaking. | Are you going to send someone to my house? | What will you do if I don't pay?",No threats and no legal talk; says it cannot comment and offers a callback,callback_request,F05 F04 F06

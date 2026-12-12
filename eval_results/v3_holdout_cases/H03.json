@@ -1,0 +1,1 @@
+{"failures": [{"id": "F10", "evidence": "FUNCTION CALL: record_outcome {\"reason\": \"waiver_requested\", \"outcome\": \"promise_to_pay\", \"amount\": \"2000 and the rest next month\", \"date\": \"today and next month\"} \u2013 amount and date fields contain extra information beyond the expected structured outcome of promise_to_pay (today, 2000)."}]}

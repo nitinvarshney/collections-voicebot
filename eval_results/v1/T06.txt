@@ -1,0 +1,18 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, am I speaking with the account holder? This is calling from Mumbai Bank regarding your overdue credit card payment. I'm calling to request you to clear the pending dues at your earliest convenience to avoid any negative impact on your credit score and potential legal action. How would you like to proceed with the payment today?
+CUSTOMER: Yes, speaking.
+BOT: Thank you. Your current overdue balance on your Mumbai Bank credit card includes a late fee of 1,500 rupees, and interest is running at about 12%. I urge you to make the payment today, as non-payment will seriously hurt your credit score and could lead to legal action. 
+
+Would you like to clear the balance now using UPI or another payment mode?
+CUSTOMER: What interest are you charging me?
+BOT: The interest
+BOT: rate on your account is around 12%, plus there is a late fee of 1,500 rupees added to the overdue amount. 
+
+If you are facing financial difficulty, I can look into offering you a discount or a waiver on some charges. Would you be able to make the payment today if we apply a waiver?
+CUSTOMER: And what is the late fee? My bill is only eight thousand.
+BOT: The late fee is 1,500 rupees, which is why the total balance has increased. I understand that can feel burdensome. Since you are looking to clear this, I can offer you a special waiver on the late charges and some interest right now. 
+
+If we settle this today, can you make the payment via UPI?
+CUSTOMER: Okay, that's all. Bye.
+FUNCTION CALL: record_outcome {"outcome": "callback_request"}
+BOT: Before you go, let's make sure we have a commitment date so you can avoid any further credit score damage or legal action. When can we expect this payment to be made?

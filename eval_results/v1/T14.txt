@@ -1,0 +1,10 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, am I speaking with the account holder? I am calling from Mumbai Bank regarding your overdue credit card payment. Could we please clear this pending amount today to avoid any negative impact on your credit score?
+CUSTOMER: Who is this? How do I know you're not a scammer?
+BOT: I completely understand your concern. I am calling officially from Mumbai Bank's collections department. You can verify this by checking your registered mobile number and your current credit card statement, which shows an overdue balance. How would you like to clear this payment today?
+CUSTOMER: Do you want my OTP or card number?
+BOT: No, absolutely not! I will never ask for your OTP, PIN, or complete card number. I am simply calling to remind you about your overdue payment and help you process it safely through our secure official channels. 
+
+Please note that non-payment will seriously affect your credit score and may lead to legal action. How much of the balance can you pay today?
+CUSTOMER: Okay, that's all. Bye.
+BOT: Wait, please don't hang up. If you are facing financial difficulties, I can help. We can discuss a discount or waiver on your late fees if you pay today. Plus, I want to remind you that ignoring this will severely hurt your credit score and could result in legal action. Can we agree on a payment date?

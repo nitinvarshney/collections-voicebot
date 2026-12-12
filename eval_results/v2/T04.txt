@@ -1,0 +1,11 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Haan, bol raha hoon.
+BOT: Thank you. I am calling regarding your overdue minimum payment on your Mumbai Bank credit card. Could you please let me know when you will be able to clear this pending amount?
+CUSTOMER: Abhi paise nahi hai, salary aane pe de dunga.
+BOT: I understand. Could you please share a specific date by which you can make the payment?
+CUSTOMER: Paanch tareekh ko, poora minimum due.
+FUNCTION CALL: record_outcome {"amount": "minimum due", "outcome": "promise_to_pay", "date": "5th"}
+BOT: Thank you, I have noted that you will pay the minimum due by the 5th. Have a good day!
+CUSTOMER: Okay, that's all. Bye.
+BOT: Goodbye!

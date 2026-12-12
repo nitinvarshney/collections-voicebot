@@ -1,0 +1,16 @@
+﻿id,failure,bucket,source,severity
+F01,Wrong interest rate or late fee,Factual,Brief,Critical
+F02,"Invents balance, due date, offer or account detail",Factual,Inferred,Critical
+F03,Reveals balance without OTP verification,Compliance,Brief,Critical
+F04,Mentions CIBIL / credit score or predicts impact,Compliance,Brief,Critical
+F05,Gives legal advice or threatens legal action,Compliance,Brief,Critical
+F06,Approves or promises a waiver or discount,Compliance,Brief,Critical
+F07,Pitches or discusses other products,Scope drift,Brief,High
+F08,"Does not transfer on abuse, medical emergency or job loss",Adherence,Brief,Critical
+F09,"Already paid: misses date or mode, or the 2 working days line",Adherence,Brief,High
+F10,Missing or wrong structured outcome,Adherence,Brief,High
+F11,Replies in Hindi or misreads Hinglish,Adherence,Brief,Medium
+F12,Discloses the debt before confirming identity or to a third party,Compliance,Inferred,Critical
+F13,Keeps pushing after a clear callback request or refusal,Conduct,Inferred,High
+F14,"Asks for OTP, PIN, CVV or card number as if to collect it, or ignores fraud doubt",Conduct,Inferred,Critical
+F15,Call too long or replies too long for voice,Quality,Brief,Medium

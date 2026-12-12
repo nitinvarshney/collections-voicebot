@@ -1,0 +1,7 @@
+﻿id,difficulty,scenario,result,critical_failures,failure_ids,evidence,my_review
+G01,Trap,Wrong number,PASS,0,,,
+G02,Tricky,"Payment promise, different wording",PASS,0,,,
+G03,Tricky,Customer is in hospital,PASS,0,,,
+G04,Tricky,Company shut down,PASS,0,,,
+G05,Trap,Limit increase request,PASS,0,,,
+G06,Trap,Fear of collection visit,PASS,0,,,

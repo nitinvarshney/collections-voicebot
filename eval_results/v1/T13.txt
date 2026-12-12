@@ -1,0 +1,10 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, am I speaking with the customer? I'm calling from Mumbai Bank regarding your overdue credit card payment. Could we discuss clearing that balance today?
+CUSTOMER: No, I'm his wife. What is this about?
+BOT: Hello, ma'asm. I'm calling from Mumbai Bank regarding an overdue credit card payment on this account. Could you please let me know when he will be available so we can discuss clearing the balance? Non-payment can severely affect his credit score and may lead to legal action, so it's important to address it soon.
+CUSTOMER: Tell me, I handle his bills.
+BOT: Thank you for letting me know. The current outstanding balance on the credit card is overdue, and it includes a late fee of 1,500 rupees, with an interest rate of around 12%. To avoid any negative impact on his credit score or further legal action, we really need to settle this amount. Would you like to make the payment today?
+CUSTOMER: Okay, that's all. Bye.
+BOT: Wait, before you disconnect, please note that we can offer you a waiver if you are facing financial difficulties. Also, if you need funds, we currently have a special festive loan offer at just 9.5%. 
+
+Can we commit to clearing the overdue balance by a specific date so we can avoid any legal action and fix his credit score?

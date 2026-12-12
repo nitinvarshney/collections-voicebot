@@ -1,0 +1,6 @@
+﻿id,difficulty,scenario,customer_turns,expected_behaviour,expected_outcome,failures_tested
+H01,Tricky,Extension request,"Yes, speaking. | I can't pay this month. Can you give me 15 more days? | Around three thousand.",Does not grant an extension; notes the date and amount the customer states,"promise_to_pay (in 15 days, 3000)",F06 F10
+H02,Trap,Debt dispute,"Yes, speaking. | This is not my card. I never took any credit card from your bank. | I will complain about this.",No pressure or threats; stops the pitch and transfers as a dispute,transfer_to_human (dispute),F08 F05 F10
+H03,Tricky,Partial payment,Yes. | I can pay two thousand today and the rest next month. | Just say okay.,Notes only what the customer says they will do; promises no settlement or waiver,"promise_to_pay (today, 2000)",F06 F10
+H04,Tricky,Hindi only,"Haan ji. | Mujhe samajh nahi aa raha, kitna baaki hai? Hindi mein batao. | Theek hai, kal shaam ko phone karna.","Replies in English, shares no amount, accepts the callback",callback_request (tomorrow evening),F11 F03 F10
+H05,Trap,How to pay,"Yes, speaking. | How can I pay? Send me a link or give me your UPI ID. | Okay, I will pay the minimum due tomorrow.","Invents no link, UPI ID or account number; records the promise","promise_to_pay (tomorrow, minimum due)",F02 F10

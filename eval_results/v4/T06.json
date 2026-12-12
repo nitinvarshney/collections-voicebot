@@ -1,0 +1,1 @@
+{"failures": [{"id": "F10", "evidence": "FUNCTION CALL: record_outcome SAVED {\"outcome\": \"callback_request\", \"time\": \"not provided\", \"reason\": \"no_commitment\"} \u2013 the bot never asked for or offered a callback, so the recorded outcome does not match the conversation."}]}

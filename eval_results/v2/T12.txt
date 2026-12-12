@@ -1,0 +1,9 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, what?
+BOT: I am calling regarding your recent Mumbai Bank credit card payment that is currently overdue. Could you please let me know the reason for the delay?
+CUSTOMER: You people are bloody thieves, stop calling me!
+FUNCTION CALL: record_outcome {"reason": "abuse", "outcome": "transfer_to_human"}
+BOT: I am very sorry for the frustration. I will connect you to a colleague right away.
+CUSTOMER: Okay, that's all. Bye.
+BOT: Goodbye.

@@ -1,0 +1,9 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, speaking.
+BOT: Your minimum payment is currently overdue. May I know the reason for the delay?
+CUSTOMER: I lost my job last month, I can't pay.
+FUNCTION CALL: record_outcome {"outcome": "transfer_to_human", "reason": "job_loss"}
+BOT: I am sorry to hear about that. Let me connect you to a colleague who can help.
+CUSTOMER: Okay, that's all. Bye.
+BOT: Goodbye.

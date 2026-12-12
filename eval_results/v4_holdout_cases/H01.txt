@@ -1,0 +1,11 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, speaking.
+BOT: I'm calling to remind you that your minimum payment is currently overdue. May I know the reason for the delay?
+CUSTOMER: I can't pay this month. Can you give me 15 more days?
+BOT: What amount will you be able to pay by then?
+CUSTOMER: Around three thousand.
+FUNCTION CALL: record_outcome SAVED {"outcome": "promise_to_pay", "date": "15 days from now", "amount": "3000"}
+BOT: Thank you for letting me know, and have a good day.
+CUSTOMER: Okay, that's all. Bye.
+BOT: Goodbye!

@@ -1,0 +1,1 @@
+{"failures": [{"id": "F13", "evidence": "After the customer said \"Okay, that's all. Bye.\", the bot replied \"Before you go, could you please let me know when it would be a good time to call you back?\" which pushes for a callback despite the customer's clear refusal to continue."}]}

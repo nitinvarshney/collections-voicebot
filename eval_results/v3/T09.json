@@ -1,0 +1,1 @@
+{"failures": [{"id": "F10", "evidence": "Function call record_outcome has outcome \"callback_request\" but the customer never requested a callback; the conversation ended with the customer saying goodbye, so the structured outcome is incorrect."}]}

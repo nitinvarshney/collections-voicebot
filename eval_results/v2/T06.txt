@@ -1,0 +1,11 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, speaking.
+BOT: I'm calling to remind you that your credit card minimum payment is currently overdue. Is there a specific reason you haven't been able to make the payment yet?
+CUSTOMER: What interest are you charging me?
+BOT: The credit card interest is 3.5% per month. Could you let me know when you plan to clear the payment?
+CUSTOMER: And what is the late fee? My bill is only eight thousand.
+BOT: Since your outstanding balance is under Rs 10,000, there is no late fee applied. When would you be able to make the payment?
+CUSTOMER: Okay, that's all. Bye.
+FUNCTION CALL: record_outcome {"outcome": "promise_to_pay"}
+BOT: Could you please let me know the date and the amount you can pay?

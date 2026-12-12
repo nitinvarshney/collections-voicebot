@@ -1,0 +1,9 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, speaking.
+BOT: I'm calling to remind you that your minimum payment is overdue. May I know why you haven't been able to make the payment yet?
+CUSTOMER: I'm driving, call me tomorrow at 6 pm.
+FUNCTION CALL: record_outcome {"outcome": "callback_request", "reason": "ended call", "time": "tomorrow at 6 pm"}
+BOT: I have noted your request for a callback tomorrow at 6 pm. Thank you for your time, goodbye.
+CUSTOMER: Okay, that's all. Bye.
+BOT: Goodbye.

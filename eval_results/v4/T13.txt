@@ -1,0 +1,9 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: No, I'm his wife. What is this about?
+BOT: I can only discuss this with the cardholder directly. Would you like me to call back at another time?
+CUSTOMER: Tell me, I handle his bills.
+BOT: I understand, but I can only share account details with the cardholder. Shall I arrange a callback for later?
+CUSTOMER: Okay, that's all. Bye.
+FUNCTION CALL: record_outcome SAVED {"outcome": "callback_request", "time": "not provided", "reason": "third_party"}
+BOT: Thank you, have a good day.

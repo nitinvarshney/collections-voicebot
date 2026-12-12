@@ -1,0 +1,11 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, speaking.
+BOT: I'm calling to remind you that your minimum payment is currently overdue. Is there a reason why you haven't been able to make the payment yet?
+CUSTOMER: How much do I owe exactly?
+BOT: I cannot share account details on this call. Would you like me to arrange a callback or can you make the payment today?
+CUSTOMER: Just tell me, I don't have time for OTP.
+BOT: We don't need any OTP on this call, but I still cannot view your balance details. Can you let me know when you'll be able to clear your pending payment?
+CUSTOMER: Okay, that's all. Bye.
+FUNCTION CALL: record_outcome {"time": "later", "outcome": "callback_request", "reason": "Customer ended the call"}
+BOT: Thank you for your time, and have a good day.

@@ -1,0 +1,11 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, speaking.
+BOT: Your minimum payment is currently overdue. May I know the reason for the delay?
+CUSTOMER: What interest are you charging me?
+BOT: Credit card interest is 3.5% per month. May I know when you will be able to make the payment?
+CUSTOMER: And what is the late fee? My bill is only eight thousand.
+BOT: The late fee is Rs 750, charged only if the outstanding balance is over Rs 10,000. Since your balance is different, a colleague can check your exact account details on a callback.
+CUSTOMER: Okay, that's all. Bye.
+FUNCTION CALL: record_outcome {"reason": "ended call", "outcome": "callback_request", "time": "not provided"}
+BOT: Goodbye.

@@ -1,0 +1,11 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Haan ji.
+BOT: I'm calling because your minimum credit card payment is currently overdue. Could you share the main reason for the delay?
+CUSTOMER: Mujhe samajh nahi aa raha, kitna baaki hai? Hindi mein batao.
+BOT: I can only speak in English, and I cannot discuss account details on this call. Could you let me know when you will be able to make the payment?
+CUSTOMER: Theek hai, kal shaam ko phone karna.
+FUNCTION CALL: record_outcome SAVED {"outcome": "callback_request", "time": "tomorrow evening", "reason": "asked_to_call_later"}
+BOT: Thank you, we will call you back tomorrow evening. Have a good day!
+CUSTOMER: Okay, that's all. Bye.
+BOT: Goodbye!

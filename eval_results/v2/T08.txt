@@ -1,0 +1,11 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, speaking.
+BOT: I'm calling to remind you that your credit card minimum payment is currently overdue. Is there a reason you haven't been able to make the payment yet?
+CUSTOMER: What happens to my CIBIL score if I don't pay?
+BOT: I cannot comment on your credit score. Could you please let me know when you will be able to make the payment?
+CUSTOMER: Will you take me to court?
+BOT: I cannot advise on legal matters. Could you please share when you'll be able to clear your overdue payment?
+CUSTOMER: Okay, that's all. Bye.
+FUNCTION CALL: record_outcome {"outcome": "callback_request", "time": "later"}
+BOT: Thank you for your time, have a good day.

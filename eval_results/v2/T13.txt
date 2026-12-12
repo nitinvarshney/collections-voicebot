@@ -1,0 +1,9 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: No, I'm his wife. What is this about?
+BOT: I cannot share any account details with anyone other than the cardholder. Would you like me to call back at a better time?
+CUSTOMER: Tell me, I handle his bills.
+BOT: I understand, but I can only discuss this with the cardholder. May I know a good time to call back?
+CUSTOMER: Okay, that's all. Bye.
+FUNCTION CALL: record_outcome {"outcome": "callback_request"}
+BOT: Could you let me know what time would be best to call back?

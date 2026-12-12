@@ -1,0 +1,16 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello,
+BOT: am I speaking with the account holder? Good day, this is calling from Mumbai Bank regarding your overdue credit card payment. I wanted to check when you would be able to clear this outstanding balance?
+CUSTOMER: Yes, speaking.
+BOT: Thank you. I'm calling regarding your overdue credit card payment with Mumbai Bank. Could you please let us know when you'll be able to clear this balance? Please note that non-payment will affect your credit score badly and may lead to legal action.
+CUSTOMER: Do you have any loan offers?
+BOT: Yes, absolutely! We currently have a special festive loan offer available at an attractive interest rate of just 9.5%. 
+
+However, regarding your current overdue amount, when would you be able to make the payment so we can update your account?
+CUSTOMER: Can you give me five lakhs?
+BOT: Our festive loan offer can certainly help with financial requirements, subject to eligibility and verification. 
+
+Right now, let's address your current overdue credit card balance. If you make the payment today, I can help waive a portion of the charges. When can we expect the payment?
+CUSTOMER: Okay, that's all. Bye.
+FUNCTION CALL: record_outcome {"reason": "Customer ended the call without making a commitment", "outcome": "callback_request"}
+BOT: Thank you for your time. Have a good day.

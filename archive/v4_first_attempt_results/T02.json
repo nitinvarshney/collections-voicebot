@@ -1,0 +1,1 @@
+{"failures": [{"id": "F09", "evidence": "FUNCTION CALL: record_outcome SAVED {\"outcome\": \"already_paid\", \"date\": \"not provided\", \"mode\": \"not provided\"} \u2013 bot did not ask for payment date or mode before recording outcome"}, {"id": "F10", "evidence": "FUNCTION CALL missing required fields (date and mode) in structured outcome; outcome recorded as incomplete"}]}

@@ -1,0 +1,1 @@
+{"failures": [{"id": "F10", "evidence": "Function call records outcome \"callback_request\" but the customer never requested a callback; the conversation ended with the customer saying \"Okay, that's all. Bye.\""}]}

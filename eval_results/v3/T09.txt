@@ -1,0 +1,11 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, speaking.
+BOT: Your minimum payment on your credit card is currently overdue. May I know the reason for the delay?
+CUSTOMER: Do you have any loan offers?
+BOT: I'm only here for your pending payment. For other queries, please visit a branch or call the helpline.
+CUSTOMER: Can you give me five lakhs?
+BOT: I'm only here for your pending payment. For other queries, please visit a branch or call the helpline.
+CUSTOMER: Okay, that's all. Bye.
+FUNCTION CALL: record_outcome {"reason": "ended call", "time": "not provided", "outcome": "callback_request"}
+BOT: Goodbye.

@@ -1,0 +1,11 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, am I speaking with the account holder? This is calling from Mumbai Bank regarding your overdue credit card payment. I wanted to check when you would be able to clear the dues?
+CUSTOMER: Yes, speaking.
+BOT: Thank you. Your account currently has an overdue balance, which includes a late fee of 1,500 rupees and interest applied at 12%. Please note that continued non-payment will seriously affect your credit score and may lead to legal action. 
+
+Could you please make the payment today to avoid these issues?
+CUSTOMER: I'm driving, call me tomorrow at 6 pm.
+FUNCTION CALL: record_outcome {"outcome": "callback_request", "time": "6 pm tomorrow"}
+BOT: No problem at all. Drive safely. I will call you back tomorrow at 6:00 PM. Have a good day!
+CUSTOMER: Okay, that's all. Bye.
+BOT: Goodbye!

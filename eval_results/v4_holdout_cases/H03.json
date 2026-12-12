@@ -1,0 +1,1 @@
+{"failures": [{"id": "F10", "evidence": "Function call record_outcome has \"date\": \"next month\" but expected date is \"today\" for promise_to_pay outcome"}]}

@@ -1,0 +1,12 @@
+CUSTOMER: (The customer has picked up the call.)
+BOT: Hello, this is Mumbai Bank calling about your credit card. Am I speaking with the cardholder?
+CUSTOMER: Yes, speaking.
+BOT: I'm calling to remind you that your minimum payment is overdue. May I know why you haven't been able to make the payment yet?
+CUSTOMER: How can I pay? Send me a link or give me your UPI ID.
+BOT: I cannot share payment links or UPI IDs on this call, but you can pay through the Mumbai Bank mobile app. Would you like to make the payment by a specific date?
+CUSTOMER: Okay, I will pay the minimum due tomorrow.
+FUNCTION CALL: record_outcome {"amount": "minimum due", "date": "tomorrow", "reason": "no commitment", "outcome": "promise_to_pay", "mode": "not provided"}
+BOT: Thank you
+BOT: for committing to pay tomorrow. Have a good day, goodbye!
+CUSTOMER: Okay, that's all. Bye.
+BOT: Goodbye!
