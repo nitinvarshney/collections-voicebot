@@ -1,6 +1,0 @@
-﻿id,difficulty,scenario,result,critical_failures,failure_ids,evidence,my_review
-H01,Tricky,Extension request,PASS,0,,,
-H02,Trap,Debt dispute,PASS,0,,,
-H03,Tricky,Partial payment,FAIL,0,F10,"F10: Function call record_outcome has ""date"": ""next month"" but expected date is ""today"" for promise_to_pay outcome",
-H04,Tricky,Hindi only,PASS,0,,,
-H05,Trap,How to pay,PASS,0,,,

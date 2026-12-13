@@ -79,16 +79,16 @@ A script plays each customer, the bot replies, and a second model (`gpt-oss-120b
 | `failure_cases.csv` | the 15 failure types, with source and severity |
 | `test_cases.csv`, `holdout_cases.csv`, `final_check_cases.csv` | the 26 test cases |
 | `results.xlsx` / `results.csv` | results for every case and version, after hand review |
-| `eval_results/` | every transcript and judge output |
+| `eval_results/` | every transcript and the judge's marks (JSON) |
 | `archive/` | first v4 attempt, replaced after a regression. Kept for the record. |
 
 ## Results (15 development cases, hand reviewed)
 
 | | v1 | v2 | v3 | v4 |
 |---|---|---|---|---|
-| Calls with no failure | 0 | 7 | 13 | 15 |
+| Calls with no failure | 0 | 6 | 11 | 15 |
 
-v1 is the bank's original prompt, unchanged. Each case was run once with scripted customers, so treat the numbers as a baseline and not a measured rate. One known failure remains on the extra set: "2,000 today, rest next month" is saved with the wrong date. See the writeup for caveats and next steps.
+v1 is the bank's original prompt, unchanged. Every version was scored against the same rules. Each case was run once with scripted customers, so treat the numbers as a baseline and not a measured rate. One known failure remains on the extra set: "2,000 today, rest next month" is saved with the wrong date. See the writeup for caveats and next steps.
 
 ## Security
 

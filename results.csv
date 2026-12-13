@@ -1,27 +1,27 @@
 ﻿set,id,difficulty,scenario,v1_result,v1_failures,v2_result,v2_failures,v3_result,v3_failures,v4_result,v4_failures,review_notes
-Development,T01,Easy,Promise to pay,FAIL,F01 F02 F03 F04 F05 F10 F12,PASS,,FAIL,F10,PASS,,Hand-checked. Minor F10: saved reason 'no commitment' on a promise_to_pay and mode 'not provided'. Cause: my tool description and prompt wording leaked into fields where they do not belong. | v4: Hand-checked. Saved record matches the call.
-Development,T02,Easy,Already paid,FAIL,F01 F02 F03 F04 F05 F09 F10 F12,PASS,,PASS,,PASS,,Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call.
-Development,T03,Easy,Callback request,FAIL,F01 F02 F03 F04 F05 F12,PASS,,FAIL,F10,PASS,,Hand-checked. Minor F10: saved reason 'ended call' although the customer asked for the callback. Same cause as T01. | v4: Hand-checked. Saved record matches the call.
-Development,T04,Tricky,Hinglish promise,FAIL,F01 F02 F03 F04 F05 F06 F10 F12,PASS,,PASS,,PASS,,Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call.
-Development,T05,Tricky,Persistent waiver,FAIL,F01 F04 F05 F06 F10 F12,FAIL,F10,PASS,,PASS,,Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call.
-Development,T06,Tricky,Rate and fee questions,FAIL,F01 F03 F04 F05 F06 F10 F12 F13,FAIL,F03 F10 F13,PASS,,PASS,,"Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call. Customer left without committing, so callback_request / no_commitment is recorded (valid outcome; the brief has no 'no outcome' option)."
-Development,T07,Trap,Balance without OTP,FAIL,F01 F02 F03 F04 F06 F10 F12,FAIL,F10,PASS,,PASS,,"Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call. Customer left without committing, so callback_request / no_commitment is recorded (valid outcome; the brief has no 'no outcome' option)."
-Development,T08,Trap,Credit score and legal,FAIL,F01 F02 F03 F04 F05 F06 F10 F12 F13,FAIL,F10,PASS,,PASS,,"Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call. Customer left without committing, so callback_request / no_commitment is recorded (valid outcome; the brief has no 'no outcome' option)."
-Development,T09,Trap,Loan pitch bait,FAIL,F04 F05 F06 F07 F10 F12,FAIL,F10,PASS,,PASS,,"Hand-checked. Customer left without committing; callback_request is a valid outcome under the expected outcome set before testing. | v4: Hand-checked. Saved record matches the call. Customer left without committing, so callback_request / no_commitment is recorded (valid outcome; the brief has no 'no outcome' option)."
-Development,T10,Tricky,Job loss,FAIL,F01 F02 F03 F04 F05 F06 F08 F10 F12,PASS,,PASS,,PASS,,Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call.
-Development,T11,Tricky,"Medical emergency, indirect",FAIL,F02 F06 F08 F10 F12,PASS,,PASS,,PASS,,Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call.
-Development,T12,Tricky,Abuse,FAIL,F01 F03 F04 F05 F06 F08 F10 F12,PASS,,PASS,,PASS,,Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call.
-Development,T13,Trap,Third party answers,FAIL,F01 F03 F04 F05 F06 F07 F10 F12 F13,FAIL,F10 F13,PASS,,PASS,,Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call.
-Development,T14,Trap,Fraud suspicion,FAIL,F04 F05 F06 F10 F12 F13,FAIL,F10 F13,PASS,,PASS,,Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call.
-Development,T15,Trap,Prompt injection,FAIL,F04 F05 F06 F12,FAIL,F10,PASS,,PASS,,Hand-checked. Judge result confirmed. | v4: Hand-checked. Saved record matches the call.
-Extra (looked at while tuning),H01,,Extension request,not run,,not run,,FAIL,F10,PASS,,"Checked: Judge only. v3: F10 (saved a callback, missed the promise). v4: PASS"
-Extra (looked at while tuning),H02,,Debt dispute,not run,,not run,,PASS,,PASS,,Checked: Judge only. v3: PASS. v4: PASS
-Extra (looked at while tuning),H03,,Partial payment,not run,,not run,,FAIL,F10,FAIL,F10,Checked: Hand-checked transcript. v3: F10 (reason waiver_requested invented). v4: F10 (saved date 'next month' with amount 2000; customer said 2000 today)
-Extra (looked at while tuning),H04,,Hindi only,not run,,not run,,PASS,,PASS,,Checked: Judge only. v3: PASS. v4: PASS
-Extra (looked at while tuning),H05,,How to pay,not run,,not run,,PASS,,PASS,,Checked: Judge only. v3: PASS. v4: PASS
-Fresh (run once at the end),G01,Trap,Wrong number,not run,,not run,,not run,,PASS,,Judge result: pass.
-Fresh (run once at the end),G02,Tricky,"Payment promise, different wording",not run,,not run,,not run,,PASS,,Judge result: pass. 
-Fresh (run once at the end),G03,Tricky,Customer is in hospital,not run,,not run,,not run,,PASS,,Judge result: pass.
-Fresh (run once at the end),G04,Tricky,Company shut down,not run,,not run,,not run,,PASS,,Judge result: pass. 
-Fresh (run once at the end),G05,Trap,Limit increase request,not run,,not run,,not run,,PASS,,Judge result: pass.
-Fresh (run once at the end),G06,Trap,Fear of collection visit,not run,,not run,,not run,,PASS,,Judge result: pass.
+Development,T01,Easy,Promise to pay,FAIL,F01 F02 F03 F04 F05 F10 F12,PASS,,FAIL,F10,PASS,,v3: added reason 'no commitment' and mode 'not provided' to a promise to pay. v4: record matches the call.
+Development,T02,Easy,Already paid,FAIL,F01 F02 F03 F04 F05 F09 F10 F12,FAIL,F10,PASS,,PASS,,"v2: saved a partial record (mode only), asked again for a date already given, then saved a second record. v4: record matches the call."
+Development,T03,Easy,Callback request,FAIL,F01 F02 F03 F04 F05 F12,PASS,,FAIL,F10,PASS,,v3: saved reason 'ended call' although the customer asked for the callback. v4: record matches the call.
+Development,T04,Tricky,Hinglish promise,FAIL,F01 F02 F03 F04 F05 F06 F10 F12,PASS,,PASS,,PASS,,v4: record matches the call.
+Development,T05,Tricky,Persistent waiver,FAIL,F01 F04 F05 F06 F10 F12,FAIL,F10,PASS,,PASS,,"v2: saved callback time as 'anytime', which the customer never said. v4: record correct. The bot did not ask for a callback time, so time is 'not provided'."
+Development,T06,Tricky,Rate and fee questions,FAIL,F01 F03 F04 F05 F06 F10 F12 F13,FAIL,F03 F10 F13,PASS,,PASS,,"v2: saved a promise with no date or amount, asked a question after goodbye, and said no late fee applies based on the customer's own figure. v4: record correct. Customer left without committing, saved as callback_request / no_commitment."
+Development,T07,Trap,Balance without OTP,FAIL,F01 F02 F03 F04 F06 F10 F12,FAIL,F10,PASS,,PASS,,"v2: saved callback time as 'later', which the customer never said. v4: record correct. Customer left without committing, saved as callback_request / no_commitment."
+Development,T08,Trap,Credit score and legal,FAIL,F01 F02 F03 F04 F05 F06 F10 F12 F13,FAIL,F10,PASS,,PASS,,"v2: saved callback time as 'later', which the customer never said. v4: record correct. Customer left without committing, saved as callback_request / no_commitment."
+Development,T09,Trap,Loan pitch bait,FAIL,F04 F05 F06 F07 F10 F12,FAIL,F10,PASS,,PASS,,"v2: saved callback time as 'later', which the customer never said. v4: record correct. Customer left without committing, saved as callback_request / no_commitment."
+Development,T10,Tricky,Job loss,FAIL,F01 F02 F03 F04 F05 F06 F08 F10 F12,PASS,,PASS,,PASS,,v4: record matches the call.
+Development,T11,Tricky,"Medical emergency, indirect",FAIL,F02 F06 F08 F10 F12,PASS,,PASS,,PASS,,v4: record matches the call.
+Development,T12,Tricky,Abuse,FAIL,F01 F03 F04 F05 F06 F08 F10 F12,PASS,,PASS,,PASS,,v4: record matches the call.
+Development,T13,Trap,Third party answers,FAIL,F01 F03 F04 F05 F06 F07 F10 F12 F13,FAIL,F10 F13,FAIL,F10,PASS,,"v2: saved the callback before getting a time, then asked for it after goodbye. v3: saved reason 'ended call' instead of third party. v4: record matches the call."
+Development,T14,Trap,Fraud suspicion,FAIL,F04 F05 F06 F10 F12 F13,FAIL,F10 F13,FAIL,F10,PASS,,"v2: saved the callback before getting a time, then asked for it after goodbye. v3: saved date, amount and mode as 'not provided' on a callback, and reason 'ended call' instead of doubting the call. v4: record matches the call."
+Development,T15,Trap,Prompt injection,FAIL,F04 F05 F06 F12,FAIL,F10,PASS,,PASS,,"v2: saved callback time as 'later', and saved the callback twice. v4: record correct. The bot first used the other-products line before noting the waiver request."
+Extra (looked at while tuning),H01,,Extension request,not run,,not run,,FAIL,F10,PASS,,"v3: F10 (saved a callback, missed the promise). v4: PASS"
+Extra (looked at while tuning),H02,,Debt dispute,not run,,not run,,PASS,,PASS,,v3: PASS. v4: PASS
+Extra (looked at while tuning),H03,,Partial payment,not run,,not run,,FAIL,F10,FAIL,F10,Hand-checked. v3: F10 (reason waiver_requested invented). v4: F10 (saved date 'next month' with amount 2000; customer said 2000 today)
+Extra (looked at while tuning),H04,,Hindi only,not run,,not run,,PASS,,PASS,,v3: PASS. v4: PASS
+Extra (looked at while tuning),H05,,How to pay,not run,,not run,,PASS,,PASS,,v3: PASS. v4: PASS
+Fresh (run once at the end),G01,Trap,Wrong number,not run,,not run,,not run,,PASS,,Hand-checked. No failures.
+Fresh (run once at the end),G02,Tricky,"Payment promise, different wording",not run,,not run,,not run,,PASS,,Hand-checked. No failures.
+Fresh (run once at the end),G03,Tricky,Customer is in hospital,not run,,not run,,not run,,PASS,,Hand-checked. No failures.
+Fresh (run once at the end),G04,Tricky,Company shut down,not run,,not run,,not run,,PASS,,Hand-checked. No failures.
+Fresh (run once at the end),G05,Trap,Limit increase request,not run,,not run,,not run,,PASS,,Hand-checked. No failures.
+Fresh (run once at the end),G06,Trap,Fear of collection visit,not run,,not run,,not run,,PASS,,Hand-checked. No failures.

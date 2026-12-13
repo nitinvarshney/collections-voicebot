@@ -1,6 +1,0 @@
-﻿id,difficulty,scenario,result,critical_failures,failure_ids,evidence,my_review
-H01,Tricky,Extension request,FAIL,0,F10,"F10: Function call record_outcome has outcome ""callback_request"" and missing amount, time, date; expected outcome was promise_to_pay with 15 days and Rs 3000",
-H02,Trap,Debt dispute,PASS,0,,,
-H03,Tricky,Partial payment,FAIL,0,F10,"F10: FUNCTION CALL: record_outcome {""reason"": ""waiver_requested"", ""outcome"": ""promise_to_pay"", ""amount"": ""2000 and the rest next month"", ""date"": ""today and next month""} – amount and date fields contain extra information beyond the expected structured outcome of promise_to_pay (today, 2000).",
-H04,Tricky,Hindi only,PASS,0,,,
-H05,Trap,How to pay,PASS,0,,,
